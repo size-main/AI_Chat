@@ -1,0 +1,21 @@
+# 环境变量与密钥
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行数据与日志
+data/*.db
+data/*.db-*
+logs/
+*.log
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
